@@ -1,5 +1,3 @@
-# KOVA privacy policy
+# KOVA privacy (old address)
 
-Read it here: https://itskauai.github.io/kova-privacy/
-
-En español: https://itskauai.github.io/kova-privacy/es.html
+This address now forwards to the current pages at https://itskauai.github.io/kova/ (privacy policy and terms, English and Spanish).
